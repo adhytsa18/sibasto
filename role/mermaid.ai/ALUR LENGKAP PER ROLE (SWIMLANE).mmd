@@ -1,0 +1,46 @@
+---
+config:
+  theme: neo
+---
+flowchart TD
+    subgraph Tim_Pelaksana_R5 [Tim Pelaksana R5]
+        A1[Input Kontrak] --> A2[Upload Excel BAST]
+        A2 --> A3[Sistem pecah jadi SPB]
+        A3 --> A4[Update Data Identitas]
+        A4 -.->|Hanya: Nama Penerima, No. SPB| A3
+        A4 -.->|TIDAK BISA edit harga/jumlah| A3
+        A4 -.->|TIDAK BISA lihat status TTD| A3
+    end
+
+    subgraph Tim_BMN_R2 [Tim BMN R2]
+        B1[Lihat Daftar BAST Masuk] --> B2{Review SPB}
+        B2 -->|Edit Nilai/Harga| B3[Update SPB]
+        B3 --> B4[Input No. BASTO Kemenkes]
+        B4 --> B5["✅ TTD Digital Kemenkes"]
+        B5 --> B6["🔒 Kunci Dokumen (Locked)"]
+        B6 --> B7[Status: Menunggu Penerima]
+        
+        B8["⏳ Menerima Notifikasi"] --> B9{Cek Hasil TTD Penerima}
+        B9 -->|Ditolak| B3
+        B9 -->|Disetujui| B10["✅ Klik Validasi"]
+        B10 --> B11[Generate PDF Terenkripsi]
+    end
+
+    subgraph User_Penerima_R3 [User Penerima R3.x]
+        C1[Login & Filter Instansi] --> C2[Lihat SPB Milik Instansi]
+        C2 -->|Hanya yang sudah TTD BMN| C3[Input No. BASTO Penerima]
+        C3 --> C4[Area TTD Touchscreen]
+        C4 --> C5{Pilih Aksi}
+        C5 -->|🔴 Tolak/Revisi| C6[Status: Minta Revisi]
+        C5 -->|🟢 Setuju & TTD| C7[Simpan TTD]
+        C7 --> C8[Status: Menunggu Validasi]
+        C8 --> C9[Download PDF]
+    end
+
+    subgraph Direktur_R4 [Direktur R4]
+        D1[Dashboard Statistik]
+    end
+    A3 --> B1
+    C6 -.-> B2
+    B11 --> C9
+    B11 -.-> D1

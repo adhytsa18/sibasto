@@ -1,0 +1,128 @@
+<mxfile host="65bd71144e">
+    <diagram name="Flowchart" id="0">
+        <mxGraphModel dx="1796" dy="2653" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1400" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="e17" style="orthogonalEdgeStyle;rounded=0;html=1;edgeStyle=elbowEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="C" target="E" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="720"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e18" style="orthogonalEdgeStyle;rounded=0;html=1;edgeStyle=elbowEdgeStyle;" parent="1" source="P" target="Q" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1290" y="390"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="2" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-wrap-mode: nowrap;&quot;&gt;📱 Fase 1: Registrasi &amp;amp; Login&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="351" y="-250" width="306.67" height="396" as="geometry">
+                        <mxRectangle x="120" y="30" width="140" height="30" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="26" value="" style="edgeStyle=none;html=1;" edge="1" parent="2" source="A" target="25">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="A" value="Halaman Register" style="rounded=1;whiteSpace=wrap;html=1;" parent="2" vertex="1">
+                    <mxGeometry x="63" y="57" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="C" value="System:&amp;nbsp;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Menunggu Aktivasi&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="2" vertex="1">
+                    <mxGeometry x="53" y="297" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="27" value="" style="edgeStyle=none;html=1;" edge="1" parent="2" source="25" target="C">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="25" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Klik Daftar&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="2">
+                    <mxGeometry x="53" y="167" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-wrap-mode: nowrap;&quot;&gt;📝 Fase 2: Proses TTD&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="760" y="-257" width="483" height="1005" as="geometry">
+                        <mxRectangle x="-110" y="650" width="140" height="30" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e4" style="orthogonalEdgeStyle;rounded=0;html=1;" parent="18" source="E" target="F" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" style="orthogonalEdgeStyle;rounded=0;html=1;" parent="18" source="F" target="G" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" style="orthogonalEdgeStyle;rounded=0;html=1;" parent="18" source="G" target="H" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" style="orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="18" source="H" target="K" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="233" y="477" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e10" value="🔴 Tolak" style="orthogonalEdgeStyle;rounded=0;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="18" source="K" target="L" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e14" style="orthogonalEdgeStyle;rounded=0;html=1;" parent="18" source="O" target="P" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="E" value="Dashboard Penerima" style="rounded=1;whiteSpace=wrap;html=1;" parent="18" vertex="1">
+                    <mxGeometry x="123" y="57" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="F" value="Tabel: Belum TTD Penerima" style="rounded=1;whiteSpace=wrap;html=1;" parent="18" vertex="1">
+                    <mxGeometry x="103" y="155" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="G" value="Halaman Detail SPB" style="rounded=1;whiteSpace=wrap;html=1;" parent="18" vertex="1">
+                    <mxGeometry x="123" y="257" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="H" value="Data Read-Only" style="rounded=1;whiteSpace=wrap;html=1;" parent="18" vertex="1">
+                    <mxGeometry x="123" y="347" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="K" value="Pilih Aksi" style="rhombus;whiteSpace=wrap;html=1;" parent="18" vertex="1">
+                    <mxGeometry x="153" y="437" width="160" height="86" as="geometry"/>
+                </mxCell>
+                <mxCell id="O" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Input No. BASTO Penerima&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;           fillColor=#d5e8d4;strokeColor=#82b366;" parent="18" vertex="1">
+                    <mxGeometry x="258" y="775" width="180" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="P" value="Status: Menunggu Validasi" style="rounded=1;whiteSpace=wrap;html=1;" parent="18" vertex="1">
+                    <mxGeometry x="228" y="882" width="240" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="L" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Status: Minta Revisi&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;           fillColor=#f8cecc;strokeColor=#b85450;" parent="18" vertex="1">
+                    <mxGeometry x="10" y="570" width="180" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="23" value="" style="edgeStyle=none;html=1;" edge="1" parent="18" source="22" target="21">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="22" value="Tanda Tangan BASTO" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="18">
+                    <mxGeometry x="238" y="570" width="220" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="e12" value="🟢 Setuju" style="orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="18" source="K" target="22" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="24" value="" style="edgeStyle=none;html=1;" edge="1" parent="18" source="21" target="O">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="348" y="757" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="21" value="Input No. BASTO Penerima" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="18">
+                    <mxGeometry x="239.5" y="658" width="217" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-wrap-mode: nowrap;&quot;&gt;📦 Fase 3: Selesai&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                    <mxGeometry x="1330" y="-250" width="310" height="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="Q" value="Notifikasi: PDF Siap" style="rounded=1;whiteSpace=wrap;html=1;" parent="19" vertex="1">
+                    <mxGeometry x="45" y="50" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="R" value="Halaman Arsip" style="rounded=1;whiteSpace=wrap;html=1;" parent="19" vertex="1">
+                    <mxGeometry x="45" y="163" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="S" value="System: Download File Enkripsi" style="rounded=1;whiteSpace=wrap;html=1;" parent="19" vertex="1">
+                    <mxGeometry x="25" y="288" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e15" style="orthogonalEdgeStyle;rounded=0;html=1;" parent="19" source="Q" target="R" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e16" style="orthogonalEdgeStyle;rounded=0;html=1;" parent="19" source="R" target="S" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

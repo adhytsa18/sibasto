@@ -1,0 +1,120 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ERD Sistem BASTO">
+    <mxGraphModel dx="1800" dy="1000" grid="1" gridSize="10" guides="1"
+      tooltips="1" connect="1" arrows="1" fold="1"
+      page="1" pageScale="1" pageWidth="2200" pageHeight="1400">
+
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- ROLES -->
+        <mxCell id="roles"
+          value="ROLES&#xa;────────────&#xa;PK id : int&#xa;code : string&#xa;name : string"
+          style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="240" height="140" as="geometry"/>
+        </mxCell>
+
+        <!-- USERS -->
+        <mxCell id="users"
+          value="USERS&#xa;────────────&#xa;PK id : uuid&#xa;name : string&#xa;email : string UK&#xa;password : string&#xa;FK role_id : uuid&#xa;FK instansi_id : uuid&#xa;nip : string&#xa;jabatan : string"
+          style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="360" y="40" width="320" height="250" as="geometry"/>
+        </mxCell>
+
+        <!-- INSTANSIS -->
+        <mxCell id="instansis"
+          value="INSTANSIS&#xa;────────────&#xa;PK id : uuid&#xa;nama : string&#xa;kode_instansi : string&#xa;alamat : string&#xa;jenis : string"
+          style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="40" y="320" width="280" height="190" as="geometry"/>
+        </mxCell>
+
+        <!-- KONTRAK -->
+        <mxCell id="kontrak"
+          value="KONTRAK&#xa;────────────&#xa;PK id : uuid&#xa;nomor_kontrak : string UK&#xa;nama_kontrak : string&#xa;nilai_kontrak : decimal&#xa;tanggal_kontrak : date&#xa;FK instansi_id : uuid"
+          style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="400" y="360" width="340" height="220" as="geometry"/>
+        </mxCell>
+
+        <!-- BAST -->
+        <mxCell id="bast"
+          value="BAST&#xa;────────────&#xa;PK id : uuid&#xa;FK kontrak_id : uuid&#xa;nomor_bast : string&#xa;file_path_excel : string&#xa;FK uploaded_by : uuid&#xa;status : string"
+          style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="860" y="360" width="320" height="220" as="geometry"/>
+        </mxCell>
+
+        <!-- SPB -->
+        <mxCell id="spb"
+          value="SPB&#xa;────────────&#xa;PK id : uuid&#xa;FK bast_id : uuid&#xa;nomor_spb : string&#xa;nama_item : string&#xa;jumlah : int&#xa;harga_satuan : decimal&#xa;total_harga : decimal&#xa;FK instansi_penerima_id : uuid"
+          style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="1300" y="320" width="360" height="280" as="geometry"/>
+        </mxCell>
+
+        <!-- BASTO -->
+        <mxCell id="basto"
+          value="BASTO&#xa;────────────&#xa;PK id : uuid&#xa;FK spb_id : uuid&#xa;nomor_basto_kemenkes : string&#xa;nomor_basto_penerima : string&#xa;ttd_digital_penerima : string&#xa;is_locked : boolean&#xa;pdf_file_name : string&#xa;status : string"
+          style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="1780" y="320" width="380" height="280" as="geometry"/>
+        </mxCell>
+
+        <!-- RELATIONS -->
+
+        <mxCell id="r1" value="1..N" edge="1" parent="1"
+          source="roles" target="users"
+          style="orthogonalEdgeStyle;startArrow=ERone;endArrow=ERmany;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="r2" value="1..N" edge="1" parent="1"
+          source="instansis" target="users"
+          style="orthogonalEdgeStyle;startArrow=ERone;endArrow=ERmany;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="r3" value="1..N" edge="1" parent="1"
+          source="instansis" target="kontrak"
+          style="orthogonalEdgeStyle;startArrow=ERone;endArrow=ERmany;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="r4" value="upload" edge="1" parent="1"
+          source="users" target="bast"
+          style="orthogonalEdgeStyle;dashed=1;startArrow=ERone;endArrow=ERmany;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="r5" value="validasi" edge="1" parent="1"
+          source="users" target="basto"
+          style="orthogonalEdgeStyle;dashed=1;startArrow=ERone;endArrow=ERmany;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="r6" value="1..N" edge="1" parent="1"
+          source="kontrak" target="bast"
+          style="orthogonalEdgeStyle;startArrow=ERone;endArrow=ERmany;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="r7" value="1..N" edge="1" parent="1"
+          source="bast" target="spb"
+          style="orthogonalEdgeStyle;startArrow=ERone;endArrow=ERmany;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="r8" value="1..1" edge="1" parent="1"
+          source="spb" target="basto"
+          style="orthogonalEdgeStyle;startArrow=ERone;endArrow=ERone;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

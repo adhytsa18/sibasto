@@ -1,0 +1,6 @@
+Role,Kode,Scope Data,Edit SPB (Harga/Jml),Hapus Data,Aksi Khusus
+Administrator,R1,Seluruh Instansi,❌,❌,Kelola User & Role
+Tim BMN,R2,Semua Kontrak,✅,✅,"TTD Kemenkes,  Review Nilai BASTO, Input No. BASTO,  Generate PDF,Tolak TTD"
+Penerima,R3.x,Instansi Sendiri,❌,❌,"TTD Penerima,  Review Nilai BASTO, Input No. BASTO,  Tolak Revisi"
+Pelaksana,R5,Data Input Sendiri,❌,❌,"Upload BAST, Edit Hanya Nama Penerima & No. SPB"
+Direktur,R4,Global (Read Only),❌,❌,Lihat Dashboard Statistik

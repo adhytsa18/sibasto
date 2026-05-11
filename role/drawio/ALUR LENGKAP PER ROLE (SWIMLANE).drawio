@@ -1,0 +1,224 @@
+<mxfile host="65bd71144e">
+    <diagram name="Workflow Multi Role" id="0">
+        <mxGraphModel dx="2049" dy="871" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1800" math="0" shadow="0">
+            <root>
+                <mxCell id="0">
+                    <Object as="cells">
+                        <Object as="u">
+                            <Object geometry="&lt;mxGeometry x=&quot;1010&quot; y=&quot;60&quot; width=&quot;460&quot; height=&quot;1408.75&quot;/&gt;"/>
+                        </Object>
+                    </Object>
+                </mxCell>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="x1" style="orthogonalEdgeStyle;html=1;edgeStyle=elbowEdgeStyle;" parent="1" source="A3" target="B1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="390" y="220"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="x2" style="orthogonalEdgeStyle;html=1;strokeColor=#000000;entryX=1;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=elbowEdgeStyle;" parent="1" source="C6" target="B3" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="890" y="640"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="x3" style="orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" parent="1" source="B11" target="C9" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="x4" style="dashed=1;orthogonalEdgeStyle;html=1;edgeStyle=elbowEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;elbow=vertical;" parent="1" source="B11" target="D1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1210" y="1470"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="2" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-wrap-mode: nowrap;&quot;&gt;👷 Tim Pelaksana R5&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;rounded=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+                    <mxGeometry x="70" y="60" width="280" height="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="A1" value="Input Kontrak(BAST) dan SPB" style="rounded=1;whiteSpace=wrap;html=1;" parent="2" vertex="1">
+                    <mxGeometry x="50" y="30" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="A2" value="Upload Excel&amp;nbsp;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Kontrak(BAST) dan SPB&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="2" vertex="1">
+                    <mxGeometry x="50" y="140" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="A3" value="Sistem pecah antara&amp;nbsp;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Kontrak(BAST) dan SPB&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="2" vertex="1">
+                    <mxGeometry x="50" y="250" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="A4" value="Update Data Identitas" style="rounded=1;whiteSpace=wrap;html=1;" parent="2" vertex="1">
+                    <mxGeometry x="50" y="360" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="A5" value="Hanya: Nama Penerima, No. SPB, Item Barang, Total Item, Total Jumlah Harga" style="shape=note;whiteSpace=wrap;html=1;           fillColor=#fff2cc;strokeColor=#d6b656;" parent="2" vertex="1">
+                    <mxGeometry x="10" y="470" width="260" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="A6" value="TIDAK BISA edit harga/jumlah" style="shape=note;whiteSpace=wrap;html=1;           fillColor=#f8cecc;strokeColor=#b85450;" parent="2" vertex="1">
+                    <mxGeometry x="10" y="550" width="260" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" style="orthogonalEdgeStyle;html=1;" parent="2" source="A1" target="A2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" style="orthogonalEdgeStyle;html=1;" parent="2" source="A2" target="A3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" style="orthogonalEdgeStyle;html=1;" parent="2" source="A3" target="A4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="🏢 Tim BMN R2" style="swimlane;whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+                    <mxGeometry x="440" y="60" width="480" height="1440" as="geometry"/>
+                </mxCell>
+                <mxCell id="B1" value="Lihat Daftar&amp;nbsp;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Kontrak(BAST) dan SPB&amp;nbsp;&lt;/span&gt;Masuk" style="rounded=1;whiteSpace=wrap;html=1;" parent="3" vertex="1">
+                    <mxGeometry x="145" y="40" width="259" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="B2" value="Review Nilai&amp;nbsp;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;BASTO&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;" parent="3" vertex="1">
+                    <mxGeometry x="191" y="188" width="161" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3" value="Update&amp;nbsp;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Nilai&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;BASTO&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="3" vertex="1">
+                    <mxGeometry x="13" y="348" width="201" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="23" value="" style="edgeStyle=none;html=1;" parent="3" source="B5" target="20" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="B5" value="✅ TTD Digital Kemenkes" style="rounded=1;whiteSpace=wrap;html=1;           fillColor=#d5e8d4;" parent="3" vertex="1">
+                    <mxGeometry x="151" y="448" width="241" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="B6" value="🔒 Kunci Dokumen (Locked)" style="rounded=1;whiteSpace=wrap;html=1;           fillColor=#f5f5f5;" parent="3" vertex="1">
+                    <mxGeometry x="151" y="670" width="241" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="B7" value="Status: Menunggu Penerima" style="rounded=1;whiteSpace=wrap;html=1;" parent="3" vertex="1">
+                    <mxGeometry x="151" y="790" width="241" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="B8" value="⏳ Menerima Event" style="rounded=1;whiteSpace=wrap;html=1;" parent="3" vertex="1">
+                    <mxGeometry x="151" y="890" width="241" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="B9" value="Cek Hasil TTD Penerima" style="rhombus;whiteSpace=wrap;html=1;" parent="3" vertex="1">
+                    <mxGeometry x="181" y="1010" width="181" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="B10" value="✅ Klik Validasi" style="rounded=1;whiteSpace=wrap;html=1;           fillColor=#d5e8d4;" parent="3" vertex="1">
+                    <mxGeometry x="80" y="1170" width="181" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="B11" value="Generate PDF Terenkripsi" style="rounded=1;whiteSpace=wrap;html=1;" parent="3" vertex="1">
+                    <mxGeometry x="60" y="1290" width="221" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e10" style="orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="3" source="B1" target="B2" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="270.5" y="150" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e11" style="orthogonalEdgeStyle;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" parent="3" source="B2" target="B3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; font-weight: 400;&quot;&gt;🔴 Tolak&lt;/span&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;strokeColor=#666666;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1;fillColor=default;" parent="e11" vertex="1" connectable="0">
+                    <mxGeometry x="0.0353" y="4" relative="1" as="geometry">
+                        <mxPoint x="-4" y="49" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e15" style="orthogonalEdgeStyle;html=1;" parent="3" source="B6" target="B7" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e16" style="orthogonalEdgeStyle;html=1;" parent="3" source="B8" target="B9" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e18" value="Disetujui" style="orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="3" target="B10" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="180" y="1060" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e19" style="orthogonalEdgeStyle;html=1;" parent="3" source="B10" target="B11" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e12" style="orthogonalEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" parent="3" source="B3" target="B5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" style="edgeStyle=none;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1;" parent="3" source="B2" target="B5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; font-weight: 400;&quot;&gt;🟢 Setuju&lt;/span&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;strokeColor=#666666;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1;fillColor=default;" parent="9" vertex="1" connectable="0">
+                    <mxGeometry x="0.2596" y="-3" relative="1" as="geometry">
+                        <mxPoint x="3" y="-75" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="B12" value="Ditolak → Revisi" style="rounded=1;whiteSpace=wrap;html=1;           fillColor=#f8cecc;strokeColor=#b85450;" parent="3" vertex="1">
+                    <mxGeometry x="310" y="1170" width="161" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e17" value="Ditolak" style="orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="3" source="B9" target="B12" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="24" value="" style="edgeStyle=none;html=1;" parent="3" source="20" target="B6" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="Input No. BASTO Kemenkes" style="rounded=1;whiteSpace=wrap;html=1;" parent="3" vertex="1">
+                    <mxGeometry x="141" y="551" width="261" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-wrap-mode: nowrap;&quot;&gt;👤 User Penerima R3.x&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+                    <mxGeometry x="1010" y="60" width="500" height="994" as="geometry"/>
+                </mxCell>
+                <mxCell id="C2" value="Lihat&amp;nbsp;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;BASTO&amp;nbsp;&lt;/span&gt;Milik Instansi" style="rounded=1;whiteSpace=wrap;html=1;" parent="5" vertex="1">
+                    <mxGeometry x="100" y="150" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="C3" value="Review Nilai&amp;nbsp;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;BASTO&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="5" vertex="1">
+                    <mxGeometry x="90" y="260" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="C5" value="Pilih Aksi" style="rhombus;whiteSpace=wrap;html=1;" parent="5" vertex="1">
+                    <mxGeometry x="140" y="370" width="160" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="C6" value="Status: Minta Revisi" style="rounded=1;whiteSpace=wrap;html=1;           fillColor=#f8cecc;strokeColor=#b85450;" parent="5" vertex="1">
+                    <mxGeometry x="30" y="550" width="180" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="" style="edgeStyle=none;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1;" parent="5" source="C7" target="17" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="C7" value="Simpan TTD" style="rounded=1;whiteSpace=wrap;html=1;           fillColor=#d5e8d4;" parent="5" vertex="1">
+                    <mxGeometry x="250" y="550" width="160" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="C8" value="Status: Menunggu Validasi" style="rounded=1;whiteSpace=wrap;html=1;" parent="5" vertex="1">
+                    <mxGeometry x="220" y="753" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="C9" value="Download PDF" style="rounded=1;whiteSpace=wrap;html=1;" parent="5" vertex="1">
+                    <mxGeometry x="230" y="843" width="180" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e31" style="orthogonalEdgeStyle;html=1;" parent="5" source="C2" target="C3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e32" style="orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="5" source="C3" target="C5" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="220" y="370" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e34" value="🔴 Tolak/Revisi" style="orthogonalEdgeStyle;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="5" source="C5" target="C6" edge="1">
+                    <mxGeometry x="0.0005" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e35" value="🟢 Setuju &amp; TTD" style="orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="5" source="C5" target="C7" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="" style="edgeStyle=none;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1;" parent="5" source="17" target="C8" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="17" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Input No. BASTO Penerima&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;           fillColor=#d5e8d4;" parent="5" vertex="1">
+                    <mxGeometry x="250" y="650" width="160" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-wrap-mode: nowrap;&quot;&gt;📊 Direktur R4&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="1580" y="60" width="231" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="D1" value="Dashboard Statistik" style="rounded=1;whiteSpace=wrap;html=1;" parent="6" vertex="1">
+                    <mxGeometry x="16" y="70" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" style="edgeStyle=elbowEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1;" parent="1" source="B7" target="C2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="14" style="edgeStyle=elbowEdgeStyle;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1;" parent="1" source="C8" target="B8" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" style="edgeStyle=elbowEdgeStyle;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="B12" target="C2" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1480" y="740"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

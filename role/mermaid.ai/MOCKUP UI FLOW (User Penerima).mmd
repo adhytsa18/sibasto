@@ -1,0 +1,32 @@
+---
+config:
+  theme: neo
+  layout: dagre
+---
+flowchart TD
+    subgraph Fase1 ["📱 Fase 1: Registrasi & Login"]
+        A[Halaman Register] -->|Input: Nama, Email, Instansi| B(Klik Daftar)
+        B --> C[System: Status Pending]
+        C -->|Login| D[Popup: Menunggu Aktivasi]
+    end
+
+    subgraph Fase2 ["📝 Fase 2: Proses TTD"]
+        D -->|Aktivasi| E[Dashboard Penerima]
+        E --> F["Tabel: Belum TTD Penerima"]
+        F -->|Klik Proses| G[Halaman Detail SPB]
+        G --> H[Data Read-Only]
+        H --> I[Input No. BASTO Penerima]
+        I --> J[Canvas Tanda Tangan]
+        J --> K{Pilih Aksi}
+        K -->|"🔴 Tolak"| L[Popup Alasan]
+        L --> M[Status: Revisi]
+        K -->|"🟢 Setuju"| N[Modal Konfirmasi]
+        N --> O[Simpan TTD]
+        O --> P[Status: Menunggu Validasi]
+    end
+
+    subgraph Fase3 ["Fase 3: Selesai"]
+        P -->|BMN Validasi| Q["Notifikasi: PDF Siap"]
+        Q --> R[Halaman Arsip]
+        R -->|Klik Download| S[System: Download File Enkripsi]
+    end

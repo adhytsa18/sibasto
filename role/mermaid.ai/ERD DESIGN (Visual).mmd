@@ -1,0 +1,80 @@
+---
+config:
+  theme: neo
+---
+erDiagram
+    ROLES ||--o{ USERS : "mempunyai banyak user"
+    INSTANSIS ||--o{ USERS : "memiliki banyak user"
+    INSTANSIS ||--o{ KONTRAK : "menjalankan kontrak"
+    
+    USERS ||--o{ BAST : "upload oleh Pelaksana"
+    USERS ||--o{ BASTO : "validasi oleh BMN"
+    
+    KONTRAK ||--o{ BAST : "memiliki banyak BAST"
+    BAST ||--o{ SPB : "dipecah menjadi SPB"
+    SPB ||--|| BASTO : "menghasilkan 1 BASTO"
+
+    USERS {
+        uuid id PK
+        string name
+        string email UK
+        string password
+        uuid role_id FK
+        uuid instansi_id FK
+        string nip
+        string jabatan
+    }
+
+    ROLES {
+        int id PK
+        string code
+        string name
+    }
+
+    INSTANSIS {
+        uuid id PK
+        string nama
+        string kode_instansi
+        string alamat
+        string jenis
+    }
+
+    KONTRAK {
+        uuid id PK
+        string nomor_kontrak UK
+        string nama_kontrak
+        decimal nilai_kontrak
+        date tanggal_kontrak
+        uuid instansi_id FK
+    }
+
+    BAST {
+        uuid id PK
+        uuid kontrak_id FK
+        string nomor_bast
+        string file_path_excel
+        uuid uploaded_by FK
+        string status
+    }
+
+    SPB {
+        uuid id PK
+        uuid bast_id FK
+        string nomor_spb
+        string nama_item
+        int jumlah
+        decimal harga_satuan
+        decimal total_harga
+        uuid instansi_penerima_id FK
+    }
+
+    BASTO {
+        uuid id PK
+        uuid spb_id FK
+        string nomor_basto_kemenkes
+        string nomor_basto_penerima
+        string ttd_digital_penerima
+        boolean is_locked
+        string pdf_file_name
+        string status
+    }
